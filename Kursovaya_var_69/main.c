@@ -24,7 +24,7 @@ int main()
 
     int menu_choice; // 1 - ручной вывод, 2 - автоматический
 
-    if (scanf("%d", &menu_choice) != 1 && menu_choice != 2) {
+    if (scanf(" %d", &menu_choice) != 1 && menu_choice != 2) {
         printf("Некорректный ввод. Запущен автоматический режим.\n");
         menu_choice = 2;
     }
@@ -56,9 +56,6 @@ int main()
             else if (action == '2') {
                 step_mode = 0;
                 printf("Переход в автоматический режим до конца файла...\n");
-            }
-            else {
-                printf("Неизвестная команда '%c', выполняется чтение следующего элемента.\n", action);
             }
         }
 
